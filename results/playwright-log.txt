@@ -1,50 +1,58 @@
-{"level":30,"time":"2025-11-15T11:51:22.885Z","pid":64003,"hostname":"ubuntu","msg":"Listening on 127.0.0.1:42351"}
-{"level":30,"time":"2025-11-15T11:51:23.015Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method newBrowser"}
-{"level":30,"time":"2025-11-15T11:51:23.334Z","pid":64003,"hostname":"ubuntu","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
-{"level":30,"time":"2025-11-15T11:51:23.336Z","pid":64003,"hostname":"ubuntu","msg":"Adding 0 contexts to browser"}
-{"level":30,"time":"2025-11-15T11:51:23.336Z","pid":64003,"hostname":"ubuntu","msg":"End of node method newBrowser"}
-{"level":30,"time":"2025-11-15T11:51:23.448Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:23.449Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:23.486Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method newPage"}
-{"level":30,"time":"2025-11-15T11:51:23.488Z","pid":64003,"hostname":"ubuntu","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@20798ef9601af396b02b33a3f9cb1165\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=11c3a81e-bad8-46f5-8674-fa80e2d46ce1\"}"}
-{"level":30,"time":"2025-11-15T11:51:23.532Z","pid":64003,"hostname":"ubuntu","msg":"Setting default timeout for context context=f50e6718-c20d-456d-9525-83c84553bf57 to 10000"}
-{"level":30,"time":"2025-11-15T11:51:23.533Z","pid":64003,"hostname":"ubuntu","msg":"Changed active context: context=f50e6718-c20d-456d-9525-83c84553bf57"}
-{"level":30,"time":"2025-11-15T11:51:23.861Z","pid":64003,"hostname":"ubuntu","msg":"Video path: undefined"}
-{"level":30,"time":"2025-11-15T11:51:23.864Z","pid":64003,"hostname":"ubuntu","msg":"Changed active page"}
-{"level":30,"time":"2025-11-15T11:51:24.664Z","pid":64003,"hostname":"ubuntu","msg":"End of node method newPage"}
-{"level":30,"time":"2025-11-15T11:51:24.683Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-11-15T11:51:24.684Z","pid":64003,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
-{"level":30,"time":"2025-11-15T11:51:24.942Z","pid":64003,"hostname":"ubuntu","msg":"End of node method fillText"}
-{"level":30,"time":"2025-11-15T11:51:24.974Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method press"}
-{"level":30,"time":"2025-11-15T11:51:24.975Z","pid":64003,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
-{"level":30,"time":"2025-11-15T11:51:25.192Z","pid":64003,"hostname":"ubuntu","msg":"End of node method press"}
-{"level":30,"time":"2025-11-15T11:51:25.227Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method takeScreenshot"}
-{"level":30,"time":"2025-11-15T11:51:25.233Z","pid":64003,"hostname":"ubuntu","Take screenshot with options: ":{"path":"/home/abdelnasser/robotFramework/results/browser/screenshot/robotframework-browser-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
-{"level":30,"time":"2025-11-15T11:51:25.536Z","pid":64003,"hostname":"ubuntu","msg":"End of node method takeScreenshot"}
-{"level":30,"time":"2025-11-15T11:51:25.551Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getText"}
-{"level":30,"time":"2025-11-15T11:51:25.555Z","pid":64003,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with span.todo-count in page."}
-{"level":30,"time":"2025-11-15T11:51:25.755Z","pid":64003,"hostname":"ubuntu","msg":"Retrieved text for element span.todo-count containing 1 item left!"}
-{"level":30,"time":"2025-11-15T11:51:25.756Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getText"}
-{"level":30,"time":"2025-11-15T11:51:25.771Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method takeScreenshot"}
-{"level":30,"time":"2025-11-15T11:51:25.772Z","pid":64003,"hostname":"ubuntu","Take screenshot with options: ":{"path":"/home/abdelnasser/robotFramework/results/browser/screenshot/robotframework-browser-screenshot-2.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
-{"level":30,"time":"2025-11-15T11:51:25.978Z","pid":64003,"hostname":"ubuntu","msg":"End of node method takeScreenshot"}
-{"level":30,"time":"2025-11-15T11:51:26.011Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.022Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.035Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method closePage"}
-{"level":30,"time":"2025-11-15T11:51:26.037Z","pid":64003,"hostname":"ubuntu","msg":"Closing page with runBeforeUnload false"}
-{"level":30,"time":"2025-11-15T11:51:26.075Z","pid":64003,"hostname":"ubuntu","msg":"End of node method closePage"}
-{"level":30,"time":"2025-11-15T11:51:26.315Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.319Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.325Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.325Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.330Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.330Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.368Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.385Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.401Z","pid":64003,"hostname":"ubuntu","msg":"Changed active context: context=f50e6718-c20d-456d-9525-83c84553bf57"}
-{"level":30,"time":"2025-11-15T11:51:26.404Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method closeContext"}
-{"level":30,"time":"2025-11-15T11:51:26.465Z","pid":64003,"hostname":"ubuntu","msg":"End of node method closeContext"}
-{"level":30,"time":"2025-11-15T11:51:26.625Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:26.626Z","pid":64003,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-11-15T11:51:27.297Z","pid":64003,"hostname":"ubuntu","msg":"Start of node method closeAllBrowsers"}
-{"level":30,"time":"2025-11-15T11:51:27.398Z","pid":64003,"hostname":"ubuntu","msg":"End of node method closeAllBrowsers"}
+{"level":30,"time":"2025-11-18T11:37:26.379Z","pid":4640,"hostname":"ubuntu","msg":"Listening on 127.0.0.1:56889"}
+{"level":30,"time":"2025-11-18T11:37:26.481Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-11-18T11:37:27.539Z","pid":4640,"hostname":"ubuntu","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2025-11-18T11:37:27.540Z","pid":4640,"hostname":"ubuntu","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-11-18T11:37:27.540Z","pid":4640,"hostname":"ubuntu","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-11-18T11:37:27.583Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:27.585Z","pid":4640,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:27.601Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-11-18T11:37:27.602Z","pid":4640,"hostname":"ubuntu","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@ead933fa1f4dacd66c69740f9768bc1f\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=90da3570-aa82-452d-8106-6d1615235e17\"}"}
+{"level":30,"time":"2025-11-18T11:37:27.652Z","pid":4640,"hostname":"ubuntu","msg":"Setting default timeout for context context=b6ca4107-845c-49e9-8bb6-989cb2e00b4d to 10000"}
+{"level":30,"time":"2025-11-18T11:37:27.653Z","pid":4640,"hostname":"ubuntu","msg":"Changed active context: context=b6ca4107-845c-49e9-8bb6-989cb2e00b4d"}
+{"level":30,"time":"2025-11-18T11:37:28.160Z","pid":4640,"hostname":"ubuntu","msg":"Video path: undefined"}
+{"level":30,"time":"2025-11-18T11:37:28.160Z","pid":4640,"hostname":"ubuntu","msg":"Changed active page"}
+{"level":30,"time":"2025-11-18T11:37:29.367Z","pid":4640,"hostname":"ubuntu","msg":"End of node method newPage"}
+{"level":30,"time":"2025-11-18T11:37:29.406Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:29.418Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:29.798Z","pid":4640,"hostname":"ubuntu","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:29.816Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method press"}
+{"level":30,"time":"2025-11-18T11:37:29.817Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:29.986Z","pid":4640,"hostname":"ubuntu","msg":"End of node method press"}
+{"level":30,"time":"2025-11-18T11:37:30.033Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:30.034Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:30.191Z","pid":4640,"hostname":"ubuntu","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:30.203Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method press"}
+{"level":30,"time":"2025-11-18T11:37:30.205Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:30.257Z","pid":4640,"hostname":"ubuntu","msg":"End of node method press"}
+{"level":30,"time":"2025-11-18T11:37:30.269Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:30.270Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:30.314Z","pid":4640,"hostname":"ubuntu","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:30.341Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method press"}
+{"level":30,"time":"2025-11-18T11:37:30.341Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:30.387Z","pid":4640,"hostname":"ubuntu","msg":"End of node method press"}
+{"level":30,"time":"2025-11-18T11:37:30.401Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:30.402Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:30.426Z","pid":4640,"hostname":"ubuntu","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-18T11:37:30.434Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method press"}
+{"level":30,"time":"2025-11-18T11:37:30.434Z","pid":4640,"hostname":"ubuntu","msg":"Strict mode is enabled, find Locator with .new-todo in page."}
+{"level":30,"time":"2025-11-18T11:37:30.485Z","pid":4640,"hostname":"ubuntu","msg":"End of node method press"}
+{"level":30,"time":"2025-11-18T11:37:30.492Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.497Z","pid":4640,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.511Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method closePage"}
+{"level":30,"time":"2025-11-18T11:37:30.512Z","pid":4640,"hostname":"ubuntu","msg":"Closing page with runBeforeUnload false"}
+{"level":30,"time":"2025-11-18T11:37:30.532Z","pid":4640,"hostname":"ubuntu","msg":"End of node method closePage"}
+{"level":30,"time":"2025-11-18T11:37:30.614Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.616Z","pid":4640,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.623Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.623Z","pid":4640,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.634Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.634Z","pid":4640,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.677Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.677Z","pid":4640,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.694Z","pid":4640,"hostname":"ubuntu","msg":"Changed active context: context=b6ca4107-845c-49e9-8bb6-989cb2e00b4d"}
+{"level":30,"time":"2025-11-18T11:37:30.697Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-11-18T11:37:30.728Z","pid":4640,"hostname":"ubuntu","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-11-18T11:37:30.893Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:30.893Z","pid":4640,"hostname":"ubuntu","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-18T11:37:31.505Z","pid":4640,"hostname":"ubuntu","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-11-18T11:37:31.646Z","pid":4640,"hostname":"ubuntu","msg":"End of node method closeAllBrowsers"}

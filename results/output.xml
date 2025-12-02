@@ -1,37 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.7 on linux)" generated="2025-11-15T11:51:20.766056" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.13.7 on linux)" generated="2025-11-18T11:37:24.259919" rpa="false" schemaversion="5">
 <suite id="s1" name="robotFramework" source="/home/abdelnasser/robotFramework">
 <suite id="s1-s1" name="Tests" source="/home/abdelnasser/robotFramework/tests">
 <suite id="s1-s1-s1" name="Todos" source="/home/abdelnasser/robotFramework/tests/todos.robot">
 <kw name="New Browser" owner="Browser" type="SETUP">
-<msg time="2025-11-15T11:51:21.439557" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/home/abdelnasser/robotFramework/results/browser/traces/temp/7160ec67-e372-4241-b0e3-a7172303b973"}</msg>
-<msg time="2025-11-15T11:51:21.472316" level="INFO">Starting Browser process /home/abdelnasser/robotFramework/.venv/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:42351</msg>
-<msg time="2025-11-15T11:51:23.338818" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/home/abdelnasser/robotFramework/results/browser/traces/temp/7160ec67-e372-4241-b0e3-a7172303b973"}</msg>
+<msg time="2025-11-18T11:37:24.734930" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/home/abdelnasser/robotFramework/results/browser/traces/temp/a7f63777-b7cd-43d0-957d-85749ef2bedf"}</msg>
+<msg time="2025-11-18T11:37:24.808704" level="INFO">Starting Browser process /home/abdelnasser/robotFramework/.venv/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:56889</msg>
+<msg time="2025-11-18T11:37:27.549375" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/home/abdelnasser/robotFramework/results/browser/traces/temp/a7f63777-b7cd-43d0-957d-85749ef2bedf"}</msg>
 <arg>chromium</arg>
 <arg>No</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2025-11-15T11:51:21.438260" elapsed="1.901246"/>
+<status status="PASS" start="2025-11-18T11:37:24.733787" elapsed="2.819136"/>
 </kw>
-<test id="s1-s1-s1-t1" name="simple todo" line="6">
-<kw name="New Page" owner="Browser">
-<msg time="2025-11-15T11:51:24.672540" level="INFO">Successfully initialized new page object and opened url: https://todomvc.com/examples/react/dist/</msg>
-<msg time="2025-11-15T11:51:24.672849" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<test id="s1-s1-s1-t1" name="Add Alist of todo" line="17">
+<kw name="New Page" owner="Browser" type="SETUP">
+<msg time="2025-11-18T11:37:29.378784" level="INFO">Successfully initialized new page object and opened url: https://todomvc.com/examples/react/dist/</msg>
+<msg time="2025-11-18T11:37:29.379374" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
 <arg>https://todomvc.com/examples/react/dist/</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2025-11-15T11:51:23.458708" elapsed="1.214518"/>
+<status status="PASS" start="2025-11-18T11:37:27.590400" elapsed="1.789794"/>
 </kw>
+<variable name="@{items}">
+<msg time="2025-11-18T11:37:29.384810" level="INFO">@{items} = [ bread | butter | milk | eggs ]</msg>
+<var>bread</var>
+<var>butter</var>
+<var>milk</var>
+<var>eggs</var>
+<status status="PASS" start="2025-11-18T11:37:29.381517" elapsed="0.003798"/>
+</variable>
+<for flavor="IN">
+<iter>
+<kw name="Add Todo">
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-11-15T11:51:24.674685" level="INFO">Fills the text 'do somthing really funny' in the given field.</msg>
+<msg time="2025-11-18T11:37:29.397265" level="INFO">Fills the text 'bread' in the given field.</msg>
 <arg>.new-todo</arg>
-<arg>do somthing really funny</arg>
+<arg>${text}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-11-15T11:51:24.673787" elapsed="0.284200"/>
+<status status="PASS" start="2025-11-18T11:37:29.396425" elapsed="0.408277"/>
 </kw>
 <kw name="Press Keys" owner="Browser">
 <arg>.new-todo</arg>
@@ -39,49 +50,111 @@
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Types the given key combination into element found by ``selector``.</doc>
-<status status="PASS" start="2025-11-15T11:51:24.958595" elapsed="0.253324"/>
+<status status="PASS" start="2025-11-18T11:37:29.805130" elapsed="0.184152"/>
 </kw>
-<kw name="Take Screenshot" owner="Browser">
-<msg time="2025-11-15T11:51:25.541688" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<arg>${item}</arg>
+<status status="PASS" start="2025-11-18T11:37:29.388477" elapsed="0.601248"/>
+</kw>
+<var name="${item}">bread</var>
+<status status="PASS" start="2025-11-18T11:37:29.387344" elapsed="0.602525"/>
+</iter>
+<iter>
+<kw name="Add Todo">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-18T11:37:30.005966" level="INFO">Fills the text 'butter' in the given field.</msg>
+<arg>.new-todo</arg>
+<arg>${text}</arg>
 <tag>PageContent</tag>
-<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
-<status status="PASS" start="2025-11-15T11:51:25.213208" elapsed="0.329206"/>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-18T11:37:30.000769" elapsed="0.196397"/>
 </kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2025-11-15T11:51:25.758289" level="INFO">Text: '1 item left!'</msg>
-<arg>span.todo-count</arg>
-<arg>equals</arg>
-<arg>1 item left!</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
+<kw name="Press Keys" owner="Browser">
+<arg>.new-todo</arg>
+<arg>Enter</arg>
 <tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-11-15T11:51:25.543485" elapsed="0.215179"/>
+<tag>Setter</tag>
+<doc>Types the given key combination into element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-18T11:37:30.197554" elapsed="0.063037"/>
 </kw>
-<kw name="Take Screenshot" owner="Browser">
-<msg time="2025-11-15T11:51:25.987034" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-2.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-2.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<arg>${item}</arg>
+<status status="PASS" start="2025-11-18T11:37:29.999331" elapsed="0.261515"/>
+</kw>
+<var name="${item}">butter</var>
+<status status="PASS" start="2025-11-18T11:37:29.998116" elapsed="0.262839"/>
+</iter>
+<iter>
+<kw name="Add Todo">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-18T11:37:30.262679" level="INFO">Fills the text 'milk' in the given field.</msg>
+<arg>.new-todo</arg>
+<arg>${text}</arg>
 <tag>PageContent</tag>
-<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
-<status status="PASS" start="2025-11-15T11:51:25.759812" elapsed="0.227785"/>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-18T11:37:30.262051" elapsed="0.064593"/>
 </kw>
+<kw name="Press Keys" owner="Browser">
+<arg>.new-todo</arg>
+<arg>Enter</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given key combination into element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-18T11:37:30.329332" elapsed="0.062531"/>
+</kw>
+<arg>${item}</arg>
+<status status="PASS" start="2025-11-18T11:37:30.261445" elapsed="0.130823"/>
+</kw>
+<var name="${item}">milk</var>
+<status status="PASS" start="2025-11-18T11:37:30.261152" elapsed="0.131259"/>
+</iter>
+<iter>
+<kw name="Add Todo">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-18T11:37:30.395063" level="INFO">Fills the text 'eggs' in the given field.</msg>
+<arg>.new-todo</arg>
+<arg>${text}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-18T11:37:30.394125" elapsed="0.035953"/>
+</kw>
+<kw name="Press Keys" owner="Browser">
+<arg>.new-todo</arg>
+<arg>Enter</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given key combination into element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-18T11:37:30.430582" elapsed="0.056297"/>
+</kw>
+<arg>${item}</arg>
+<status status="PASS" start="2025-11-18T11:37:30.393221" elapsed="0.093985"/>
+</kw>
+<var name="${item}">eggs</var>
+<status status="PASS" start="2025-11-18T11:37:30.392663" elapsed="0.094661"/>
+</iter>
+<var>${item}</var>
+<value>@{items}</value>
+<status status="PASS" start="2025-11-18T11:37:29.386100" elapsed="1.101334"/>
+</for>
 <kw name="Close Page" owner="Browser">
-<msg time="2025-11-15T11:51:26.026438" level="INFO">Closing current active page.</msg>
-<msg time="2025-11-15T11:51:26.082491" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<msg time="2025-11-18T11:37:30.504111" level="INFO">Closing current active page.</msg>
+<msg time="2025-11-18T11:37:30.537922" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
-<status status="PASS" start="2025-11-15T11:51:25.999837" elapsed="0.083182"/>
+<status status="PASS" start="2025-11-18T11:37:30.488092" elapsed="0.074424"/>
 </kw>
-<msg time="2025-11-15T11:51:26.336817" level="INFO">Switching context to context=f50e6718-c20d-456d-9525-83c84553bf57 in CURRENT</msg>
-<msg time="2025-11-15T11:51:26.402786" level="INFO">Successfully changed active context: context=f50e6718-c20d-456d-9525-83c84553bf57</msg>
-<msg time="2025-11-15T11:51:26.469420" level="INFO">Successfully closed Context</msg>
-<status status="PASS" start="2025-11-15T11:51:23.339879" elapsed="2.745158"/>
+<msg time="2025-11-18T11:37:30.637400" level="INFO">Switching context to context=b6ca4107-845c-49e9-8bb6-989cb2e00b4d in CURRENT</msg>
+<msg time="2025-11-18T11:37:30.696312" level="INFO">Successfully changed active context: context=b6ca4107-845c-49e9-8bb6-989cb2e00b4d</msg>
+<msg time="2025-11-18T11:37:30.730924" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2025-11-18T11:37:27.553963" elapsed="3.011599"/>
 </test>
-<status status="PASS" start="2025-11-15T11:51:21.113818" elapsed="5.360771"/>
+<status status="PASS" start="2025-11-18T11:37:24.478266" elapsed="6.254138"/>
 </suite>
-<status status="PASS" start="2025-11-15T11:51:21.083703" elapsed="5.546402"/>
+<status status="PASS" start="2025-11-18T11:37:24.471637" elapsed="6.427125"/>
 </suite>
-<status status="PASS" start="2025-11-15T11:51:20.781806" elapsed="5.865908"/>
+<status status="PASS" start="2025-11-18T11:37:24.265758" elapsed="6.646181"/>
 </suite>
 <statistics>
 <total>
