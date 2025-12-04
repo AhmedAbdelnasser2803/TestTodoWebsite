@@ -1,0 +1,19 @@
+output-dir = "output"
+
+languages = ["german"] 
+
+[variables]  
+HEADLESS= "yes"
+
+
+# Create multi profile for dev dfault profile 
+[profiles.dev.variables]
+
+BROWSER="firefox"
+HEADLESS= "NO"
+
+[profiles.react.extend-variables]
+URL = "https://todomvc.com/examples/react/dist/"
+
+[profiles.emberjs.extend-variables]
+URL = "https://todomvc.com/examples/emberjs/todomvc/dist/"
